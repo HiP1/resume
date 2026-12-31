@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV · Ivan Phan (HiP), AI Safety Researcher</title>
+    <meta name="description" content="CV of Ivan Phan (HiP): independent AI safety researcher, former co-founder and CTO with 25 years in advertising technology. Paris, open to remote and relocation.">
+    <meta name="author" content="Ivan Phan">
+    <link rel="canonical" href="https://hip1.github.io/cv.html">
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://hip1.github.io/cv.html">
+    <meta property="og:title" content="CV · Ivan Phan (HiP), AI Safety Researcher">
+    <meta property="og:description" content="Independent AI safety researcher, former co-founder and CTO with 25 years in advertising technology.">
+    <meta property="og:image" content="https://hip1.github.io/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-VXS3WNXN0L"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-VXS3WNXN0L');
+    </script>
+    <script>
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('ip-theme'); } catch (e) {}
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            color-scheme: light;
+            --field: oklch(0.83 0.165 82); --on-field: oklch(0.2 0.02 70);
+            --bg: oklch(0.99 0.002 250); --ink: oklch(0.2 0.012 260); --soft: oklch(0.42 0.014 260);
+            --line: oklch(0.86 0.006 260); --rule: oklch(0.6 0.01 260); --mark: oklch(0.83 0.165 82);
+        }
+        html[data-theme="dark"] {
+            color-scheme: dark;
+            --field: oklch(0.17 0.012 70); --on-field: oklch(0.86 0.15 84);
+            --bg: oklch(0.21 0.01 70); --ink: oklch(0.95 0.008 84); --soft: oklch(0.78 0.012 80);
+            --line: oklch(0.36 0.012 75); --rule: oklch(0.6 0.012 75); --mark: oklch(0.76 0.15 82);
+        }
+        * { box-sizing: border-box; }
+        html { -webkit-text-size-adjust: 100%; }
+        body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.5 "Archivo", "Helvetica Neue", Arial, sans-serif; }
+        h1, h2, h3, p, ul { margin: 0; padding: 0; }
+        p, li { text-wrap: pretty; }
+        a { color: inherit; text-underline-offset: 4px; }
+        :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+        .wrap { max-width: 1080px; margin-inline: auto; padding-inline: clamp(22px, 5vw, 64px); }
+
+        header { background: var(--field); color: var(--on-field); }
+        header .wrap { padding-block: 18px clamp(34px, 5vw, 56px); }
+        .bar { display: flex; justify-content: space-between; gap: 20px; font-weight: 550; font-size: 16px; }
+        .bar a { padding-block: 10px; }
+        h1 { margin-top: clamp(22px, 4vw, 44px); font-size: clamp(46px, 8vw, 92px); font-stretch: 112%; font-weight: 780; line-height: 0.92; letter-spacing: -0.045em; margin-left: -0.04em; }
+        .title { margin-top: 18px; font-size: clamp(20px, 2.2vw, 26px); font-weight: 520; line-height: 1.25; letter-spacing: -0.012em; }
+        .contact { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 4px 24px; font-size: 16px; }
+
+        section { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 18px clamp(28px, 5vw, 64px); border-top: 3px solid var(--ink); padding-block: 26px 44px; }
+        main section:first-child { border-top: 0; padding-top: 44px; }
+        h2 { font-size: 23px; font-stretch: 108%; font-weight: 740; line-height: 1.1; letter-spacing: -0.025em; }
+        .lead { font-size: clamp(19px, 1.9vw, 22px); line-height: 1.42; letter-spacing: -0.008em; max-width: 62ch; }
+        .lead + .lead { margin-top: 0.8em; }
+        .item + .item { margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); }
+        .head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2px 24px; }
+        h3 { font-size: 19px; font-weight: 660; line-height: 1.25; letter-spacing: -0.012em; }
+        h3 a { text-decoration-thickness: 1px; text-decoration-color: var(--rule); }
+        h3 a:hover { text-decoration-color: var(--mark); text-decoration-thickness: 3px; }
+        .when { color: var(--soft); font-size: 16px; font-variant-numeric: tabular-nums; }
+        .item p { margin-top: 5px; color: var(--soft); max-width: 68ch; }
+        .item ul { margin-top: 8px; padding-left: 1.1em; color: var(--soft); max-width: 68ch; }
+        .item li + li { margin-top: 5px; }
+        .plain p { max-width: 68ch; color: var(--soft); }
+        .plain p + p { margin-top: 10px; }
+        .plain strong { color: var(--ink); font-weight: 640; }
+        @media (max-width: 760px) { section { grid-template-columns: minmax(0, 1fr); } }
+
+        @page { size: A4; margin: 13mm 15mm; }
+        @media print {
+            :root, html[data-theme="dark"] { color-scheme: light; --field: #fff; --on-field: #000; --bg: #fff; --ink: #111; --soft: #333; --line: #ccc; --rule: #999; --mark: #fdbc22; }
+            body { font-size: 11pt; line-height: 1.34; }
+            .bar { display: none; }
+            .wrap { max-width: none; padding: 0 !important; }
+            header { border-bottom: 5pt solid #fdbc22; -webkit-print-color-adjust: exact; print-color-adjust: exact; padding-bottom: 9pt; }
+            h1 { font-size: 34pt; margin-top: 0; }
+            .title { font-size: 13pt; margin-top: 6pt; }
+            .contact { font-size: 11pt; margin-top: 5pt; gap: 0 14pt; }
+            section { display: block; position: relative; padding: 8pt 0 10pt 98pt; border-top: 1.2pt solid #111; }
+            section > h2 { position: absolute; left: 0; width: 86pt; }
+            main section:first-child { padding-top: 10pt; }
+            h2 { font-size: 12pt; }
+            h3 { font-size: 11.5pt; }
+            h3 a, .plain a, .contact a { text-decoration: none; }
+            .when { font-size: 11pt; }
+            .lead { font-size: 11.5pt; line-height: 1.36; max-width: none; }
+            .lead + .lead { margin-top: 5pt; }
+            .item + .item { margin-top: 6pt; padding-top: 6pt; }
+            h1, h2, h3, .title, .lead { letter-spacing: 0; font-stretch: 100%; }
+            .head { flex-wrap: nowrap; }
+            .when { white-space: nowrap; }
+            .item { break-inside: avoid; }
+            .item p, .item ul { margin-top: 1.5pt; max-width: none; }
+            .item li + li { margin-top: 1.5pt; }
+            .plain p { max-width: none; }
+            .plain p + p { margin-top: 3pt; }
+            section:nth-last-child(-n+3) { break-inside: avoid; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="wrap">
+            <div class="bar"><a href="https://hip1.github.io/">All research</a><a href="ivan-phan-cv.pdf">Download PDF</a></div>
+            <h1>Ivan Phan</h1>
+            <p class="title">AI safety researcher, former co-founder and CTO. Publishes as HiP.</p>
+            <p class="contact"><span>Paris, France. EU citizen, open to remote and to relocation, including the US</span> <a href="mailto:ivan.phan@gmail.com">ivan.phan@gmail.com</a> <a href="https://hip1.github.io/">hip1.github.io</a> <a href="https://github.com/HiP1">github.com/HiP1</a> <a href="https://orcid.org/0009-0003-1095-5855">ORCID 0009-0003-1095-5855</a></p>
+        </div>
+    </header>
+
+    <main class="wrap">
+        <section>
+            <h2>Profile</h2>
+            <div>
+                <p class="lead">I study what AI training rewards and what that costs downstream, in model behaviour and in human judgement. The work is independent, open, and written to be checked.</p>
+                <p class="lead">Before that, I spent 25 years building advertising technology, 14 of them as co-founder and CTO of my own company. Advertising showed me what happens when a whole industry optimises for a proxy, from impressions to clicks to viewability.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Research</h2>
+            <div>
+                <div class="item">
+                    <div class="head"><h3><a href="https://hip1.github.io/#confidence">The Confidence Curriculum</a></h3><span class="when">2026</span></div>
+                    <p>Five papers and an epilogue on what follows when training rewards confidence over calibration, from model behaviour to institutions and human cognition.</p>
+                    <ul>
+                        <li>Lead study: 17 model configurations from three providers, about 350 runs plus a 250-run ablation. At baseline, 12 of 17 followed instructions hidden in the documents they summarised. Non-replications are reported.</li>
+                        <li>Phrasing mattered: on the most sensitive model, instructions framed as care captured 100% of runs, and as authority 35%.</li>
+                    </ul>
+                </div>
+                <div class="item">
+                    <div class="head"><h3><a href="https://hip1.github.io/#landscape">The Training Landscape</a></h3><span class="when">2026</span></div>
+                    <p>Five papers and an epilogue on the training pipeline.</p>
+                    <ul>
+                        <li>Uncertainty Collapse: one mechanism for sycophancy, fabrication and reward hacking, with twelve predictions.</li>
+                        <li>The Judgment Paradox: an annotation format that preserves expert disagreement instead of averaging it away.</li>
+                        <li>The Tunnel Pipeline: five conditions a training pipeline needs to judge correctness, and who pays when they are missing.</li>
+                        <li>The Verification Theatre and The Innocent-Suspect: what AI self-verification would require, and why chain-of-thought monitoring is not enough.</li>
+                        <li>Epilogue: a critical essay testing the field’s threat model against 82 cases from fiction and the behaviour logged from 2024 to 2026.</li>
+                    </ul>
+                </div>
+                <div class="item">
+                    <div class="head"><h3><a href="https://hip1.github.io/#other">LLM memory and prompt injection</a></h3><span class="when">2026</span></div>
+                    <p>Two architecture papers. Divided Focus argues that prompt injection and context degradation share a root cause, the missing separation between commands and data. Strategic Forgetting sets out tiered context retention.</p>
+                </div>
+                <div class="item">
+                    <p>All are open preprints, archived on Zenodo. I use AI models in assigned roles, including adversarial review, and keep sole editorial authority. Each paper discloses its method.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Open-source tools</h2>
+            <div>
+                <div class="item">
+                    <h3><a href="https://github.com/HiP1/Satori">Satori</a>, <a href="https://github.com/HiP1/The-Career-Spark">The Career Spark</a>, <a href="https://github.com/HiP1/English-Proficiency-Skill">English Proficiency Skill</a></h3>
+                    <p>Satori steers AI assistants away from eleven documented tendencies, such as sycophancy and false completion. The others write honest resumes and assess English from real writing.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            <div>
+                <div class="item">
+                    <div class="head"><h3>Co-founder and CTO, MadMix Digital</h3><span class="when">Dec 2010 to Dec 2024</span></div>
+                    <ul>
+                        <li>Ran product, technology, hiring and client work for an interactive ad company.</li>
+                        <li>With the team, shipped two SaaS products: sheet.media (ad creation) and Optiow (production management). Clients included Warner Bros., Carmignac, and Eurosport during the 2024 Olympics.</li>
+                        <li>Moved early on new formats: HTML5 rich media around 2012, 3D and WebGL banners around 2013, and an AI chatbot inside a banner within weeks of ChatGPT’s launch in 2022.</li>
+                        <li>Trained graphic designers into designer-developers, and mentored newcomers recruited from online gaming communities into the industry.</li>
+                    </ul>
+                </div>
+                <div class="item">
+                    <div class="head"><h3>Head of Traffic and acting CTO, Horyzon Media (SoLocal Group)</h3><span class="when">Sep 2009 to Dec 2010</span></div>
+                    <p>Ran campaign delivery across 4 billion monthly impressions and brought delivery to 100% in the first month. Joined the executive committee. Turned an order-taking team into advisers to sales.</p>
+                </div>
+                <div class="item">
+                    <div class="head"><h3>Senior Traffic Manager, then acting head and CTO, Daooda / Agorad</h3><span class="when">Jun 2006 to Jun 2008</span></div>
+                    <p>Brought programmatic buying on Right Media to a French market new to it. Repositioned a little-used dynamic pricing feature, and wrote the French training material.</p>
+                </div>
+                <div class="item">
+                    <div class="head"><h3>Founder and CTO, WishVision</h3><span class="when">Sep 2002 to Oct 2008</span></div>
+                    <p>Built a PC configurator that checked parts for compatibility, years before such tools were common.</p>
+                </div>
+                <div class="item">
+                    <div class="head"><h3>Traffic Manager, then acting CTO, Buycentral.com</h3><span class="when">Jan to Oct 2000</span></div>
+                    <p>When clients wanted to pay only for actual visits, implemented click counting, two years before Google charged per click. Acting CTO at 22.</p>
+                </div>
+                <div class="item">
+                    <div class="head"><h3>Earlier development and systems roles</h3><span class="when">1998 to 2002</span></div>
+                    <p>Web log analytics at INA, an early Présidence de la République website at Machination. Also E-Formalités, Centrale des Opticiens, X.D.N, R. Informatique.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="plain">
+                <p><strong>Research:</strong> behavioural testing of language models, prompt injection, calibration, evaluation design, multi-model adversarial review, long-form technical writing.</p>
+                <p><strong>Product and leadership:</strong> product strategy, hiring and training, client work, turning research into tools.</p>
+                <p><strong>Technical:</strong> HTML, CSS, JavaScript, PHP, SQL, Linux, Git, agent skills.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education and languages</h2>
+            <div class="plain">
+                <p><strong>DEUG MIAS,</strong> mathematics and computer science, Université Paris VI, 1997 to 1998.</p>
+                <p><strong>Classe préparatoire PCSI,</strong> physics and engineering, Lycée Charlemagne, 1995.</p>
+                <p><strong>Languages:</strong> French (native), English (C2 written), Vietnamese (basic).</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
